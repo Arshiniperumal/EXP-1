@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name:** | Arshini .P | **Reg. No.:** | 26012109 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |04.12.26 | **Batch / Section:** | BE CSE|
 
 ---
 
