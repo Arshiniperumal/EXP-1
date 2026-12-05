@@ -53,16 +53,12 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 ## CIRCUIT DIAGRAMS
 
 ### A. KVL circuit diagram
+<img width="1045" height="603" alt="Screenshot 2026-12-05 081429" src="https://github.com/user-attachments/assets/d1f1b7da-a14f-4550-9a2b-dccf1322065d" />
 
-*[ Insert the KVL circuit diagram here ]*
-
-**Figure 1:** KVL verification circuit
 
 ### B. KCL circuit diagram
 
-*[ Insert the KCL circuit diagram here ]*
-
-**Figure 2:** KCL verification circuit
+<img width="1292" height="892" alt="Screenshot 2026-12-05 081408" src="https://github.com/user-attachments/assets/0762fa54-2be0-4b84-9bec-ca9e6aad55bb" />
 
 ## SIMULATION USING PROTEUS
 
@@ -81,6 +77,7 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 **Figure 4:** Proteus simulation of KCL circuit
 
 ## OBSERVATION AND TABULATION
+<img width="1280" height="960" alt="bee 1 4" src="https://github.com/user-attachments/assets/4dd3bc7e-dae9-4c47-b4a6-39f4557667a3" />
 
 ### A. KVL – Voltage measurements
 
@@ -103,10 +100,9 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 According to KVL, **Vs = VR1 + VR2 + VR3**.
 
 Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
+<img width="1280" height="960" alt="bee 1" src="https://github.com/user-attachments/assets/e36a8972-1a86-413c-a55e-23bb90f9aa42" />
+<img width="1280" height="960" alt="bee 1 1" src="https://github.com/user-attachments/assets/1df31f1b-a83e-46b3-8263-123418129369" />
 
-*[ Paste the KVL calculation screenshot here ]*
-
-**Figure 5:** KVL calculation
 
 ### B. KCL
 
@@ -114,9 +110,9 @@ According to KCL, **It = I1 + I2 + I3**.
 
 Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
 
-*[ Paste the KCL calculation screenshot here ]*
 
-**Figure 6:** KCL calculation
+<img width="1280" height="960" alt="beee 1 2" src="https://github.com/user-attachments/assets/4a623694-6c4b-4729-ae29-8fe1224a4dca" />
+<img width="1280" height="960" alt="beee 1 3" src="https://github.com/user-attachments/assets/cd687190-79b8-4ba0-8297-a5431e784bc7" />
 
 ## RESULT
 
